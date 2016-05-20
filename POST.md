@@ -9,7 +9,7 @@ Request
 
 Field      | Description | Required | DataType
 -----------|-------------|----------|---------
-`document` | The link to a document which needs to be verified. | Required | String
+`document` | The link to the document which the verification belongs to. | Required | String
 `user`     | The person the document belongs to. | Required | String
 `expires`  | The date after which a verification expires. | Optional | DateTime
 
