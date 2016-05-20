@@ -1,5 +1,5 @@
 ```
-PATCH /reports/{guid}
+PATCH /verifications/{guid}
 ```
 
 Request
