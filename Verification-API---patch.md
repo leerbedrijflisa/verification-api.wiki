@@ -26,7 +26,7 @@ Content-Type: application/json
 [{
     "action": "replace",
     "field": "status",
-    "value": accepted
+    "value": "accepted"
 }]
 ```
 
