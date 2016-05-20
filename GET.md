@@ -1,5 +1,5 @@
 ```
-GET /reports/id
+GET /reports/{guid}
 ```
 
 Response
