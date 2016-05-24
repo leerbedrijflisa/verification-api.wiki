@@ -3,8 +3,8 @@ PATCH /verifications/{guid}
 ```
 
 
-```
 ###Note:
+```
 A verification can only be patched as long as the status is "pending",
 and the expiration date and time has not been reached.
 ```
